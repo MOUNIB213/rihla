@@ -1,0 +1,85 @@
+<!DOCTYPE html>
+<html lang="ar" dir="rtl">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+<title>منيب خالدي</title>
+<meta name="description" content="منيب خالدي يبني مواقع وتطبيقات وبوتات تيليجرام تحل مشاكل الناس. Mounib Khaldi builds websites, apps and Telegram bots that solve people’s problems.">
+<meta property="og:title" content="منيب خالدي · Mounib Khaldi">
+<meta property="og:description" content="مواقع وتطبيقات وبوتات تحل مشاكل الناس.">
+<meta name="theme-color" content="#f3f8fc">
+<meta http-equiv="Content-Security-Policy" content="default-src 'self'; script-src 'self'; style-src 'self' 'unsafe-inline'; img-src 'self' blob:; connect-src 'self' https://api.github.com; object-src 'none'; base-uri 'none'; form-action 'none'">
+<link rel="icon" href="favicon.svg" type="image/svg+xml">
+<link rel="preload" href="fonts/kufam-arabic-wght-normal.woff2" as="font" type="font/woff2" crossorigin>
+<link rel="stylesheet" href="style.css">
+<script type="module" src="app.js"></script>
+</head>
+<body>
+<a class="skip" href="#work" data-t="skip">إلى الأعمال</a>
+
+<header class="bar">
+  <nav aria-label="أقسام الصفحة" data-l="nav">
+    <a href="#about" data-t="about">عني</a>
+    <a href="#work" data-t="work">أعمالي</a>
+    <a href="#contact" data-t="contact">تواصل</a>
+  </nav>
+  <div>
+    <button type="button" id="calm" aria-pressed="false" data-t="calm">أوقف الحركة</button>
+    <button type="button" id="lang" lang="en">English</button>
+  </div>
+</header>
+
+<div id="route" class="route" aria-hidden="true"><i></i><i></i><i></i><i></i><i></i><b id="spot">جهازك</b></div>
+
+<canvas id="scene" aria-hidden="true"></canvas>
+<main>
+  <section id="top" class="stop hero" data-stage="device"><div class="in">
+    <h1 id="name" class="name">منيب خالدي</h1>
+    <div class="under">
+    <p class="lead" data-t="lead">أبني مواقع وتطبيقات وبوتات تحل مشاكل الناس.</p>
+    <p class="go"><a class="btn" href="#work" data-t="see">شاهد أعمالي</a></p>
+    <p class="trip" data-t="trip">انزل بالصفحة لتسافر من جهازك إلى الخادم، ثم تعود.</p>
+    </div>
+  </div></section>
+
+  <section id="about" class="stop about" data-stage="cable" aria-labelledby="h-about"><div class="in">
+    <h2 id="h-about" data-t="about">عني</h2>
+    <p id="story" class="story"></p>
+    <div class="meter"><p id="ping" role="status"></p><button type="button" id="again" class="btn" data-t="again">قِس مرة أخرى</button></div>
+  </div></section>
+
+  <section class="stop ports" data-stage="router" aria-labelledby="h-about"><div class="in">
+    <ul id="services"></ul>
+  </div></section>
+
+  <section id="work" class="stop work" data-stage="server" aria-labelledby="h-work"><div class="in">
+    <h2 id="h-work" data-t="work">أعمالي</h2>
+    <p id="problem" class="none" role="status" hidden></p>
+    <p id="none" class="none" hidden></p>
+  </div></section>
+  <div id="projects"></div>
+
+  <section class="stop back" data-stage="cable" aria-labelledby="h-back"><div class="in">
+    <h2 id="h-back" data-t="back">وصل الرد إلى جهازك.</h2>
+    <p id="total" class="total"></p>
+    <p class="local" data-t="local">قيست هذه الأرقام في متصفحك، ولم تُرسل إلى أحد.</p>
+  </div></section>
+
+  <section id="contact" class="stop contact" data-stage="device" aria-labelledby="h-contact"><div class="in">
+    <h2 id="h-contact" data-t="ask">عندك فكرة؟ راسلني.</h2>
+    <ul id="ways"></ul>
+  </div></section>
+</main>
+
+<div class="floats">
+  <a href="#top" id="rise" data-t="rise" hidden>إلى البداية</a>
+  <div id="quick">
+    <ul id="quick-list" hidden></ul>
+    <button type="button" id="quick-open" aria-expanded="false" aria-controls="quick-list" data-t="write">راسلني</button>
+  </div>
+</div>
+
+<dialog id="sheet" aria-labelledby="sheet-title"></dialog>
+<noscript><p class="nojs">تحتاج هذه الصفحة إلى JavaScript لعرض الأعمال. تجدها أيضاً على <a href="https://github.com/MOUNIB213">github.com/MOUNIB213</a>.</p></noscript>
+</body>
+</html>
